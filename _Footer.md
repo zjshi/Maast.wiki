@@ -1,1 +1,7 @@
-[Maast](https://github.com/zjshi/Maast#maast)
+* [Maast](https://github.com/zjshi/Maast#maast)
+* [What Maast does](https://github.com/zjshi/Maast#what-maast-does)
+* [How to cite](https://github.com/zjshi/Maast#how-to-cite)
+* [Installation](https://github.com/zjshi/Maast#installation)
+* [Conda Installation](https://github.com/zjshi/Maast#conda-installation)
+* [How to use](https://github.com/zjshi/Maast#how-to-use)
+* * [Type SNPs from a set of whole genome assemblies and sequencing reads from beginning to end in one single command line](https://github.com/zjshi/Maast#type-snps-from-a-set-of-whole-genome-assemblies-and-sequencing-reads-from-beginning-to-end-in-one-single-command-line)
